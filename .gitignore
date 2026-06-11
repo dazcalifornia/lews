@@ -1,0 +1,46 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / tooling state
+.cache/
+.claude/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# CMake build directories and generated files
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+compile_commands.json
+
+# Compiler and linker outputs
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.dSYM/
+
+# Test and runtime output
+*.log
+*.tmp
+*.temp
+*.save
+*.sav
+
+# Local environment files
+.env
+.env.*
+!.env.example
